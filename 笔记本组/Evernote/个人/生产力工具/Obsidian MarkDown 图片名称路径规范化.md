@@ -1,0 +1,280 @@
+---
+title: "Obsidian MarkDown 图片名称路径规范化"
+source: "https://zhuanlan.zhihu.com/p/30892308149"
+published:
+created: 2026-05-18
+description: "目录引言：Obsidian 图片管理存在两个问题1. 无法自由的定义图片名称和路径2. wiki 链接不具有普适性，用别的笔记软件不能正常显示图片一、两个问题的解决思路1. 命名和路径问题：怎么统一规范，路径怎么设置？2. …"
+tags:
+  - "clippings"
+---
+[收录于 · Makrdown 笔记经验分享](https://www.zhihu.com/column/c_1880284673852289867)
+
+40 人赞同了该文章
+
+目录
+
+收起
+
+目录
+
+引言：Obsidian 图片管理存在两个问题
+
+1\. 无法自由的定义图片名称和路径
+
+2\. wiki 链接不具有普适性，用别的笔记软件不能正常显示图片
+
+一、两个问题的解决思路
+
+1\. 命名和路径问题：怎么统一规范，路径怎么设置？
+
+2\. 普适性问题：图片链接转换前后对比
+
+二、相关插件设置
+
+⭐Custom Attachment location 解决问题 1
+
+⭐Consistent Attachments and Links 解决问题 2
+
+三、单个笔记 图片整理流程
+
+四、批量笔记 图片整理流程
+
+其他插件
+
+Clearing Unused Images
+
+Image Converter
+
+Find orphaned files and broken links
+
+paste image rename
+
+其他链接
+
+什么是相对路径？
+
+## 目录
+
+- 引言：Obsidian 图片管理存在两个问题
+- 1\. 无法自由的定义图片名称和路径
+	- 2\. wiki 链接不具有普适性，用别的笔记软件不能正常显示图片
+- 一、两个问题的解决思路
+- 1\. 命名和路径问题：怎么统一规范，路径怎么设置？
+	- 2\. 普适性问题：图片链接转换前后对比
+- 二、相关插件设置
+- ⭐Custom Attachment location 解决问题 1
+	- ⭐Consistent Attachments and Links 解决问题 2
+- 三、单个笔记 图片整理流程
+- 四、批量笔记 图片整理流程
+- 其他插件
+- 其他链接
+- 什么是相对路径？
+
+## 引言：Obsidian 图片管理存在两个问题
+
+### 1\. 无法自由的定义图片名称和路径
+
+Obsidian 默认附件存放在同一个文件夹里，这意味着你的库会逐渐变成一个整体，时间越长越难以将部分笔记分离出来。
+
+比如，本科、硕士毕业了，或者某一项长期工作完成了，想把从整个库中把一部分相关笔记备份起来，比如 “硕士期间”，你可以直接将这些笔记 markdown 文件剪切走，但是对应的图片怎么办呢？整个库的图片都是混在一起的。
+
+### 2\. wiki 链接不具有普适性，用别的笔记软件不能正常显示图片
+
+Obsidian 默认的图片链接是wiki链接，`![[比如这样]]` ，这种格式用别的软件是打不开的。
+
+这两点问题让我难受了许久，一直不敢在markdown笔记中添加图片，生怕污染了笔记库，经过多次尝试，终于找到了合适的解决方案。
+
+这篇笔记将介绍两个插件来解决这两个痛点问题，实现图片自由！！
+
+## 一、两个问题的解决思路
+
+### 1\. 命名和路径问题：怎么统一规范，路径怎么设置？
+
+图片命名和存放路径应该统一有规律
+
+**图片位置与笔记位置相对一致，且随笔记的位置改变而改变。**  
+**图片名称与笔记名称相对一致，且随笔记的名称改变而改变。**
+
+常见的图片文件夹有两种
+
+1. 图片统一放在库里的某个文件夹下  
+	这种方式清晰明了，但是如果想导出或归档部分笔记，很难从附件库中筛选出对应的图片。
+2. 图片跟随笔记放在相对路径的对应文件夹下 `./assets/${filename}`
+![](./_resources/Obsidian_MarkDown_图片名称路径规范化/file-20260518151110957.jpg)
+
+示例
+
+这是一个例子，test 1 和 test 2 是两篇不同的笔记，笔记和assets是平级关系，笔记的图片分别在 assets 文件夹下的test 1 和 test 2 内。不仅文件夹命名有规律，图片命名也有规律。  
+这种方式乍一看会稍微有些乱，但是每个文件夹下的图片都是和笔记对应好的，归档或导出时不需要大动干戈。
+
+### 2\. 普适性问题：图片链接转换前后对比
+
+**笔记里的图片要用别的软件也能正常打开，不要在格式上对 obsidian 有依赖性。** （文档内应该是最基础的 markdown 相对路径链接，而不是wiki链接）
+
+这是用 Consistent Attachments and Links 转换 wiki 链接前后的对比。先给大家看一下效果图，我们的目标就是让笔记的格式更有普适性，不依赖某个特定的软件。
+
+我们可以对比一下obsidian wiki 链接和标准markdown相对路径链接
+
+![](./_resources/Obsidian_MarkDown_图片名称路径规范化/file-20260518151110949.jpg)
+
+obsidian wiki 链接和标准markdown相对路径链接
+
+---
+
+在obsidian中都可以正常打开，如下图所示：
+
+![](./_resources/Obsidian_MarkDown_图片名称路径规范化/file-20260518151110940.jpg)
+
+obsidian 打开
+
+---
+
+如果用 MarkText 打开这个笔记，可以看到 wiki 链接是无法正常加载的，如下图所示：
+
+![](./_resources/Obsidian_MarkDown_图片名称路径规范化/file-20260518151110932.jpg)
+
+MarkText 打开
+
+## 二、相关插件设置
+
+两个插件某种程度上来说是互补的，两者结合，yyds！
+
+### ⭐Custom Attachment location 解决问题 1
+
+49k下载，好用
+
+**核心功能：规范化附件的名字和路径，自定义图片名字，自动转移图片到对应文件夹**
+
+缺点：默认wiki链接且不能转换链接格式
+
+([GitHub - RainCat1998/obsidian-custom-attachment-location: Customize attachment location with variables($filename, $data, etc) like typora.](https://link.zhihu.com/?target=https%3A//github.com/RainCat1998/obsidian-custom-attachment-location))
+
+以下是个人设置
+
+- Location for new attachments: `./assets/${filename}`  
+	此处用默认的设置就好
+- Generated attachment filename: `${fileName}-${date:YYYYMMDDHHmmss}`  
+	可以改成自己想要的格式
+- Should rename attachment folder: 打开。  
+	如果笔记名字变了，存放对应图片的文件夹名字也会变。
+- Should rename attachment files: 打开。  
+	如果笔记名字变了，对应图片的名字也会变。
+- Duplicate name separator:  
+	用什么符号来分隔重复的图片名字，此处是空格
+- Should rename collected attachments：第一次批量修改时打开，后续建议关掉
+- Should delete orphan attachments: 打开
+
+### ⭐Consistent Attachments and Links 解决问题 2
+
+**核心功能：将图片wiki链接转换成标准的 markdown 相对路径链接，让笔记更有普适性**
+
+53k下载，好用，路径是按照 obsidian 默认来的，联用 Custom Attachment location 插件的路径可以覆盖默认路径。
+
+可以清理空文件夹，将附件移动到对应的文件夹。
+
+缺点：不能自定义附件名字。
+
+([GitHub - dy-sh/obsidian-consistent-attachments-and-links: Obsidian plugin. Move note with attachments.](https://link.zhihu.com/?target=https%3A//github.com/dy-sh/obsidian-consistent-attachments-and-links))
+
+## 三、单个笔记 图片整理流程
+
+一共只需要用到两个插件：Custom Attachment location 和 Consistent Attachments and Links。
+
+1\. 先用 Custom Attachment location 插件设置图片的名字和储存位置；然后收集当前笔记的附件。  
+Custom Attachment Location: Collect attachments in current note  
+此时图片的命名和存放位置已经没问题了。效果如图所示：
+
+![](./_resources/Obsidian_MarkDown_图片名称路径规范化/file-20260518151110920.jpg)
+
+示例
+
+2\. 用 Consistent Attachments and Links 插件将 wiki 图片链接转换为标准的 markdown 链接  
+Consistent Attachments and Links: Replace All Wiki Embeds with Markdown Embeds in Current note  
+此时变成了这样：叹号+中括号+小括号（小括号内只包含了附件的名字）：  
+`![test 1-20250317165307.png](test_1-20250317165307.png)`
+
+3\. 最后用 Consistent Attachments and Links 插件将链接转换为相对路径  
+Consistent Attachments and Links: Convert All Embed Paths to Relative in Current Note  
+最后变成了这样：叹号+中括号+很长的小括号（小括号内包含了附件的路径）：  
+`![test 1-20250317165307.png](assets/test_1/test_1-20250317165307.png)`
+
+**恭喜你！结束了！你的笔记此时非常干净！**
+
+## 四、批量笔记 图片整理流程
+
+与单个文件的转换类似，建议先尝试整理单个笔记确保没问题了再批量整理，批量操作前记得备份。
+
+依然只需要用到两个插件：Custom Attachment location 和 Consistent Attachments and Links。
+
+1. 用 Custom Attachment location 插件设置图片的名字和储存位置；然后收集整个库的附件。  
+	`Custom Attachment Location: Collect attachments in entire vault`
+2. 用 Consistent Attachments and Links 插件将 wiki 图片链接转换为标准的 markdown 链接  
+	`Consistent Attachments and Links: Replace All Wiki Embeds with Markdown Embeds`
+3. 最后用 Consistent Attachments and Links 插件将链接转换为相对路径  
+	`Consistent Attachments and Links: Convert All Embed Paths to Relative`
+
+## 其他插件
+
+此处推荐一些其他相关插件，非必须
+
+### Clearing Unused Images
+
+96k下载，好用
+
+清除没有被笔记链接的图片
+
+[GitHub - ozntel/oz-clear-unused-images-obsidian: Obsidian plugin to clear the images that are not used in note files anymore](https://link.zhihu.com/?target=https%3A//github.com/ozntel/oz-clear-unused-images-obsidian)
+
+### Image Converter
+
+136k下载，不是很好用
+
+图片大小转换，标注，批处理，笔记改名后附件不会自动改
+
+[GitHub - xRyul/obsidian-image-converter: ⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.](https://link.zhihu.com/?target=https%3A//github.com/xryul/obsidian-image-converter)
+
+---
+
+folder 设置
+
+location：custom
+
+{notefolder}/assets/{notename}
+
+---
+
+name 设置
+
+{notename}
+
+---
+
+link format 设置
+
+markdown
+
+### Find orphaned files and broken links
+
+177k下载，不是很好用
+
+[GitHub - Vinzent03/find-unlinked-files: Find files, which are nowhere linked, so they are maybe lost in your vault.](https://link.zhihu.com/?target=https%3A//github.com/Vinzent03/find-unlinked-files)
+
+### paste image rename
+
+71k下载
+
+重命名图片的名字
+
+[GitHub - reorx/obsidian-paste-image-rename: Renames pasted images and all the other attachments added to the vault](https://link.zhihu.com/?target=https%3A//github.com/reorx/obsidian-paste-image-rename)
+
+## 其他链接
+
+[MarkDown文件插入图片（绝对\\相对路径\\调整图像大小位置） - AomanHao - 博客园](https://link.zhihu.com/?target=https%3A//www.cnblogs.com/AomanHao/p/17830051.html)
+
+[浅谈Obsidian中的附件管理 - 经验分享 - Obsidian 中文论坛](https://link.zhihu.com/?target=https%3A//forum-zh.obsidian.md/t/topic/8497)
+
+### 什么是相对路径？
+
+[什么是相对路径？相对路径的具体写法和用法 - 司砚章 - 博客园](https://link.zhihu.com/?target=https%3A//www.cnblogs.com/jgg54335/p/14787211.html)
+
+编辑于 2025-03-18 00:33・广东
