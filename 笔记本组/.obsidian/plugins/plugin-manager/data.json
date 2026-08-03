@@ -1,0 +1,34 @@
+{
+  "pluginArr": {
+    "oz-clear-unused-images": {
+      "id": "oz-clear-unused-images",
+      "delay": 0,
+      "enabled": false
+    },
+    "consistent-attachments-and-links": {
+      "id": "consistent-attachments-and-links",
+      "delay": 1000,
+      "enabled": true
+    },
+    "obsidian-custom-attachment-location": {
+      "id": "obsidian-custom-attachment-location",
+      "delay": 0,
+      "enabled": false
+    },
+    "obsidian-importer": {
+      "id": "obsidian-importer",
+      "delay": 0,
+      "enabled": false
+    },
+    "plugin-manager": {
+      "id": "plugin-manager",
+      "delay": 0,
+      "enabled": true
+    },
+    "obsidian-local-images-plus": {
+      "id": "obsidian-local-images-plus",
+      "delay": 1000,
+      "enabled": true
+    }
+  }
+}

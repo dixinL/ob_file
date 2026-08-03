@@ -1,0 +1,10 @@
+{
+  "attachmentFolderPath": "./",
+  "showUnsupportedFiles": true,
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "relative",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "index",
+  "promptDelete": false,
+  "useMarkdownLinks": true
+}

@@ -1,0 +1,269 @@
+{
+  "main": {
+    "id": "267216d03c9d4686",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a0999240fbcb433",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30718c5ec8cbef8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evernote1/2022年你还不会serverless？看看这篇保姆级教程（上）-腾讯云开发者社区-腾讯云.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2022年你还不会serverless？看看这篇保姆级教程（上）-腾讯云开发者社区-腾讯云"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0bcfc2307d24c773",
+    "type": "split",
+    "children": [
+      {
+        "id": "2861b23fa42782a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c93766bbf41e27a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2e7e42d89e8d0f2d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "3b4b2e8067b76ba5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 306.5
+  },
+  "right": {
+    "id": "0c3421039c9bfc47",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f529afb70f2d5af",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c8a49961bbde956",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "e660821bd07f3d46",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "1a2b857a0bca8cc7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "85ee3b6b699a1e04",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "152bc2d8454d2696",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "未命名.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "未命名 的大纲"
+            }
+          },
+          {
+            "id": "a8e2180fa508cfa2",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Evernote/Evernote1/Issues · sisterAn-blog.6.md"
+              },
+              "icon": "lucide-info",
+              "title": "Issues · sisterAn-blog.6的笔记属性"
+            }
+          },
+          {
+            "id": "00ae00a55728c02a",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Evernote1/@keyframers 1.6.0  Mouse to the Metal.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "脚注"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": true,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": true,
+      "markdown-importer:打开 Markdown 格式转换器": false,
+      "oz-clear-unused-images:Clear Unused Images": false,
+      "templater-obsidian:Templater": false,
+      "pkmer:Open Pkmer Market": false,
+      "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false,
+      "rss-dashboard:RSS dashboard": false
+    }
+  },
+  "active": "30718c5ec8cbef8e",
+  "lastOpenFiles": [
+    "Eok/2022年了,还不懂requestIdleCallback么？-CSDN博客.md",
+    "Evernote1/2022年你还不会serverless？看看这篇保姆级教程（上）-腾讯云开发者社区-腾讯云.md",
+    "Evernote1/2022年你还不会serverless？看看这篇保姆级教程（下）-腾讯云开发者社区-腾讯云.md",
+    "Eok/_resources/2022年了,还不懂requestIdleCallback么？-CSDN博客",
+    "Eok/2021 年前端部署的灵魂拷问.md",
+    "Eok/_resources/2021_年前端部署的灵魂拷问",
+    "Eok/2019最新windows10永久激活码 win10专业版密钥 win10通用序列号 - 心有猛虎细嗅蔷薇 - CSDN博客.md",
+    "Eok/_resources/2019最新windows10永久激活码_win10专业版密钥_win10通用序列号_-_心有猛虎细嗅蔷薇_-_CSDN博客",
+    "Clippings/股市：改稻为桑，等倒严（2026.7.21）.md",
+    "Clippings/_resources/股市：改稻为桑，等倒严（2026.7.21）/d876f215298413463773ce361537c5b3_MD5.webp",
+    "Clippings/_resources/股市：改稻为桑，等倒严（2026.7.21）/67c94cc3ba9941a5c0f7c8dae9b5166f_MD5.webp",
+    "Clippings/_resources/股市：改稻为桑，等倒严（2026.7.21）/6ffdd1dff22cf6135248523d740d56f8_MD5.webp",
+    "Clippings/_resources/股市：改稻为桑，等倒严（2026.7.21）",
+    "Clippings/写在7月长鑫上市之前.md",
+    "Clippings/_resources/写在7月长鑫上市之前/be02b841804db4869cbdced34b4d23e3_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/5849baaee8d2b7a86b0c6328dd906e93_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/77f73a29276fcc27bba9a6daaffeeadb_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/990afafd459c7ba8b763adfdf1707219_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/123f38e1daa6c0c1814e35d2e2e6843b_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/80069a138252718122327049aa346df7_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前/7d0488695da896103dedd132c69a7b52_MD5.webp",
+    "Clippings/_resources/写在7月长鑫上市之前",
+    "Clippings/段永平换仓了。。盯上这些科技股.md",
+    "Clippings/_resources/段永平换仓了。。盯上这些科技股",
+    "Clippings/_resources",
+    "Eok/@keyframers 1.6.0  Mouse to the Metal.md",
+    "Clippings",
+    "Evernote/工作/前端/移动端/7种方法解决移动端Retina屏幕1px边框问题.md",
+    "Evernote/工作/前端/CSS/10 分钟理解 BFC 原理 - 知乎.md",
+    "Evernote/工作/前端/移动端/_resources/7种方法解决移动端Retina屏幕1px边框问题",
+    "Evernote/工作/前端/CSS/_resources/10_分钟理解_BFC_原理_-_知乎",
+    "Evernote/工作/前端/webpack/28.webpack——module、chunk和bundle的区别_webpack中的module、chunk、bundle-CSDN博客.md",
+    "Evernote/工作/前端/JS/44道JS难题，做对一半就是高手.md",
+    "Evernote/工作/前端/JS/50个最新TypeScript面试题合集 – TypeScript开发教程-CSDN博客.md",
+    "Evernote/个人/常识释义/2000年问题 - 维基百科，自由的百科全书.md",
+    "Evernote/个人/管理类/2018 年下半年信息系统项目管理师下午案例分析真题试题（二） - 知乎.md",
+    "Evernote/个人/股票/2008年股市最高点多少及行情回顾，2008年股市为什么暴跌__赢家财富网.md",
+    "Evernote/工作/面试/2018前端面试总结，看完弄懂，工资少说加3K  掘金技术征文 - 掘金.md",
+    "Evernote/工作/前端/大前端/2019前端必会黑科技之PWA.md",
+    "Evernote/工作/面试/2018大厂高级前端面试题汇总 - 掘金.md",
+    "Evernote/个人/常识释义/隐形出海：中国出海最成功的一批App，正在假装自己不是中国的.md",
+    "Evernote/个人/常识释义/99%的人不知道，用力按压硬盘就能提升几十MBs读写速度.md",
+    "99%的人不知道，用力按压硬盘就能提升几十MBs读写速度.md",
+    "Evernote/个人/常识释义/科学家研究20年沙漠绿化，烧掉100亿都没成! 结果放了500只乌龟，翻盘了.md",
+    "Evernote/个人/常识释义/12.md",
+    "Evernote/个人/常识释义/把颜色申请专利，美国高材生年入2.5亿.md",
+    "index/售后整理/字段.canvas",
+    "index/售后整理/未命名.canvas",
+    "未命名.canvas",
+    "未命名 1.canvas",
+    "index/未命名 1.canvas"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "token": "",
+  "refreshToken": "",
+  "auth": {
+    "tokenExpiresAt": 1796009524000,
+    "userInfo": {
+      "sub": "395bfbf7-e83d-44a3-8d2a-46f36ca553c7",
+      "name": "2263795426@qq.com",
+      "email": "2263795426@qq.com",
+      "avatar": null
+    },
+    "pendingOAuthSession": null
+  }
+}
